@@ -14,7 +14,7 @@ A guide for creators who review Indian mutual funds on YouTube, Instagram, X, Th
 
 ## Website
 
-The `docs/` folder is a static site for GitHub Pages: home, what to say (with and without registration), channel safety, registration, study plan, a timed mock test, a quiz, staying updated, and sources. To publish it, open Settings → Pages, set Source to "Deploy from a branch", then choose `main` and `/docs`.
+The `docs/` folder is a static site for GitHub Pages with six sections: Home, What to say (switchable between unregistered and registered), Channel safety, Get registered (how to apply, timeline, a one-time vs recurring cost calculator, combining registrations), Study & tests (study plan, quiz, timed mock test) and Stay updated. To publish it, open Settings → Pages, choose "Deploy from a branch", then select `main` and `/docs`.
 
 To rebuild after editing content: `python3 scripts/build_site.py docs docs/assets/mock.json quiz/quiz.json`
 
