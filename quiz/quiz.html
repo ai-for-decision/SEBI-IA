@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEBI quick quiz</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1d1d1b;--muted:#6b6b66;--card:#fff;--line:#e4e2da;--acc:#2f5d8a;--ok:#2e7d4f;--okbg:#e8f4ec;--bad:#b3432f;--badbg:#f8e9e5}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecebe6;--muted:#9a9890;--card:#1f1f1c;--line:#34332e;--acc:#8fb4d9;--ok:#7cc79a;--okbg:#1f3328;--bad:#e59a87;--badbg:#3a2420}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:1.5rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 24px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:1}
+.track{flex:1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--acc);transition:width .2s}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:16px}
+.q h2{font-size:1rem;margin:0 0 12px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;background:transparent;color:inherit;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:6px 0;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.opt:disabled{cursor:default}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.fb{margin-top:10px;font-size:.95rem}
+.fb b.ok{color:var(--ok)} .fb b.bad{color:var(--bad)}
+.hint{background:none;border:none;color:var(--acc);padding:0;font:inherit;font-size:.9rem;cursor:pointer;text-decoration:underline}
+.hinttext{color:var(--muted);font-size:.9rem;margin-top:6px}
+.result{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;display:none}
+.reset{margin-top:12px;background:var(--acc);color:var(--bg);border:none;border-radius:8px;padding:10px 16px;font:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1 id="title"></h1>
+<p class="sub">15 questions. Pick an answer to see why. Rules as of <span id="asof"></span>. Research, not legal advice.</p>
+<div class="bar"><div class="track"><div class="fill" id="fill"></div></div><div id="score" aria-live="polite">0 / 0</div></div>
+<div id="qs"></div>
+<div class="result" id="result" aria-live="polite"></div>
+</main>
+<script>
+const DATA = {"title": "SEBI rules for fund-review creators: quick quiz", "as_of": "2026-12-11", "questions": [{"id": "q1", "prompt": "Which provision bars SEBI-regulated entities from associating with unregistered persons who give advice or make return claims?", "options": ["IA Regulation 22", "MF Regulations 2026, Regulation 3", "RA Regulation 21", "Intermediaries Regulation 16A"], "answer": 3, "explanation": "Regulation 16A of the SEBI (Intermediaries) Regulations, 2008, in force since 29 Aug 2024 and explained in the 22 Oct 2024 circular.", "hint": "It sits in the regulations that govern all intermediaries."}, {"id": "q2", "prompt": "Who counts as a person 'engaged solely in education' under the 29 Jan 2025 FAQs?", "options": ["Anyone with no paying clients", "Anyone registered with NISM", "Someone who neither gives advice/recommendations nor makes return claims, and respects the price-data lag", "Anyone who adds an education disclaimer"], "answer": 2, "explanation": "FAQ Q8 defines it by what you don't do: neither prohibited activity. Since 1 Jul 2026 the price-data lag is 30 days.", "hint": "It is defined by two things you avoid."}, {"id": "q3", "prompt": "A video says: 'The fund's cash rose from 4% to 9% in October (AMC factsheet).' What is it?", "options": ["A trading call", "A performance claim", "A recommendation", "Factual information from a public disclosure"], "answer": 3, "explanation": "Restating a disclosed number with its source is factual. Adding 'so you should exit' would make it advice.", "hint": "Is the viewer told to do anything?"}, {"id": "q4", "prompt": "Which registration does NOT clearly cover 'exit this open-ended mutual fund' calls?", "options": ["Non-individual IA", "Research Analyst", "Part-time IA", "Individual IA"], "answer": 1, "explanation": "RA 'research services' cover only securities listed or proposed to be listed on an exchange. Open-ended MF units are not exchange-listed.", "hint": "Think about which licence is limited to listed securities."}, {"id": "q5", "prompt": "An individual IA had 1,200 clients on its busiest day last year. Deposit required?", "options": ["₹2 lakh", "₹10 lakh", "₹5 lakh", "₹1 lakh"], "answer": 1, "explanation": "Slabs: up to 150 = ₹1L; 151–300 = ₹2L; 301–1,000 = ₹5L; 1,001+ = ₹10L. (An individual would already have to convert past 300 clients.)", "hint": "Above 1,000 is the top slab."}, {"id": "q6", "prompt": "What is NISM Series X-C?", "options": ["The entry exam for RAs", "The MFD exam", "A PG programme in financial planning", "The IA renewal exam: 50 questions, 1 hour, no negative marking"], "answer": 3, "explanation": "X-C renews X-A and X-B certification. It has about 3 hours of video, then a 50-mark online exam with a 50% pass mark and no negative marking. It costs ₹2,500.", "hint": "It's for people who already hold X-A and X-B."}, {"id": "q7", "prompt": "Since when can an individual or partnership firm hold both IA and RA registration?", "options": ["16 Dec 2024", "25 Nov 2025", "1 Apr 2026", "29 Aug 2024"], "answer": 0, "explanation": "The provisos to IA Reg 9 and RA Reg 9 were inserted by the Dec 2024 amendments, effective 16 Dec 2024.", "hint": "Same date as the part-time categories."}, {"id": "q8", "prompt": "For IA Reg 22, the 'family of an individual investment adviser' includes:", "options": ["Business partners", "Spouse, children and parents", "Employees", "Siblings and cousins"], "answer": 1, "explanation": "Reg 2(1)(gb) covers the adviser, spouse, children and parents. They may not distribute to the IA's advisory clients.", "hint": "Close household relatives."}, {"id": "q9", "prompt": "What did SEBI's Oct 2025 ease-of-business circular let IAs do?", "options": ["Give a second opinion on clients' assets under a pre-existing distribution arrangement", "Earn trail commission", "Advertise past returns without verification", "Skip risk profiling"], "answer": 0, "explanation": "IAs may advise on holdings a client already has through a distributor. A 30 Oct 2025 circular allowed AUA-based fees for this.", "hint": "Many new clients already hold regular plans."}, {"id": "q10", "prompt": "Does the 26 Feb 2026 social-media disclosure circular apply to mutual fund distributors?", "options": ["Yes, as agents: the principal's registered name and number, then their own", "Only if they have over 10,000 followers", "Only on YouTube", "No, only to IAs and RAs"], "answer": 0, "explanation": "Agents with a single registration show the principal entity's details followed by their own, on the home page and at the start of each post. In force from 1 May 2026.", "hint": "MFDs are agents of mutual funds."}, {"id": "q11", "prompt": "Under the Common Advertisement Code, educational content is outside 'advertisement' when:", "options": ["It has a disclaimer", "Its branding is minimal and incidental and it has no promotional call-to-action", "It is under 60 seconds", "It's posted on a personal account"], "answer": 1, "explanation": "Any communication that promotes services or solicits interest is an advertisement, even if it is labelled educational.", "hint": "What turns content into promotion?"}, {"id": "q12", "prompt": "How does the Common Advertisement Code treat endorsements by influencers who cross the ASCI follower threshold?", "options": ["Allowed only at brand/entity level, with prior approval from the supervisory body and specified disclaimers", "Allowed freely", "Banned completely", "Allowed if paid in shares"], "answer": 0, "explanation": "Celebrity endorsement is the one category that still needs prior approval. Its cost can't be passed to clients or charged to MF schemes. Effective 7 Apr 2027.", "hint": "Prior approval was dropped for most ads, but not this one."}, {"id": "q13", "prompt": "What did SEBI's final order of 23 Oct 2026 against Avadhut Sathe Trading Academy direct?", "options": ["A ₹10 lakh fine", "Registration as an RA", "A warning letter only", "A ₹546.17 crore refund and ₹11.5 crore of penalties"], "answer": 3, "explanation": "SEBI found that the 'education' programmes were unregistered IA and RA activity. It also barred the parties from the market for two years or until the refund is made, whichever is later.", "hint": "It was one of the largest finfluencer orders."}, {"id": "q14", "prompt": "An RA's NISM XV certificate is expiring. How can it be renewed?", "options": ["No renewal needed", "NISM X-C", "NISM XV-B (renewal) or passing XV again", "NISM V-A"], "answer": 2, "explanation": "NISM offers XV-B as a remotely proctored renewal exam, or you can pass XV again.", "hint": "Renewal exams carry a letter suffix."}, {"id": "q15", "prompt": "Which line in a fund review is a return/performance claim (prohibited activity ii)?", "options": ["'The fund raised its gold ETF weight'", "'Fund A returned 12% vs its benchmark's 11% over 3 years (AMFI)'", "'My model portfolio beat every large-cap fund last year'", "'Here is the factsheet link'"], "answer": 2, "explanation": "Claiming your own picks' returns is a performance claim. Neutral, sourced fund data is factual reporting.", "hint": "Whose performance is being claimed?"}]};
+const L = "abcd";
+let answered = 0, right = 0;
+document.getElementById("title").textContent = DATA.title;
+document.getElementById("asof").textContent = DATA.as_of;
+const qs = document.getElementById("qs");
+function update(){
+  document.getElementById("score").textContent = right + " / " + answered;
+  document.getElementById("fill").style.width = (answered / DATA.questions.length * 100) + "%";
+  if (answered === DATA.questions.length) {
+    const r = document.getElementById("result");
+    const verdict = right >= 13 ? "Strong. You know the rules that matter for your channel."
+      : right >= 9 ? "Passable. Re-read the website's What to say page for the ones you missed."
+      : "Re-read the website's What to say and Registration pages, then try again.";
+    r.innerHTML = "<h2 style='margin:0 0 6px;font-size:1.1rem'>You scored " + right + " / " + answered + "</h2><p style='margin:0'>" + verdict + "</p><button class='reset' id='reset'>Try again</button>";
+    r.style.display = "block";
+    document.getElementById("reset").onclick = () => { render(); window.scrollTo(0,0); };
+  }
+}
+function render(){
+  answered = 0; right = 0; qs.innerHTML = "";
+  document.getElementById("result").style.display = "none";
+  DATA.questions.forEach((q, i) => {
+    const card = document.createElement("section"); card.className = "q";
+    const h = document.createElement("h2"); h.textContent = (i+1) + ". " + q.prompt; card.appendChild(h);
+    const btns = q.options.map((o, k) => {
+      const b = document.createElement("button"); b.className = "opt"; b.type = "button";
+      b.textContent = "(" + L[k] + ") " + o; card.appendChild(b); return b;
+    });
+    const hb = document.createElement("button"); hb.className = "hint"; hb.type = "button"; hb.textContent = "Show hint";
+    const ht = document.createElement("div"); ht.className = "hinttext"; ht.hidden = true; ht.textContent = q.hint;
+    hb.onclick = () => { ht.hidden = false; hb.hidden = true; };
+    card.appendChild(hb); card.appendChild(ht);
+    const fb = document.createElement("div"); fb.className = "fb"; card.appendChild(fb);
+    btns.forEach((b, k) => b.onclick = () => {
+      btns.forEach(x => x.disabled = true); hb.hidden = true;
+      btns[q.answer].classList.add("correct");
+      const ok = k === q.answer; if (!ok) b.classList.add("wrong");
+      answered++; if (ok) right++;
+      fb.innerHTML = "<b class='" + (ok ? "ok'>Correct." : "bad'>Not quite. The answer is (" + L[q.answer] + ").") + "</b> ";
+      fb.appendChild(document.createTextNode(q.explanation));
+      update();
+    });
+    qs.appendChild(card);
+  });
+  update();
+}
+render();
+</script>
+</body>
+</html>

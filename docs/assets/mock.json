@@ -1,0 +1,568 @@
+{
+ "questions": [
+  {
+   "id": "A1",
+   "prompt": "Under the 29 Jan 2025 FAQs as amended by SEBI's 8 May 2026 circular, a person \"engaged solely in education\" must not use market price data from the preceding ___ to name a security in a way that indicates advice.",
+   "options": [
+    "1 day",
+    "30 days",
+    "3 months",
+    "1 year"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 1,
+   "why": "FAQ Q8 amended by the 8 May 2026 circular replaced the 3-month lag with 30 days"
+  },
+  {
+   "id": "A2",
+   "prompt": "From what date does the 30-day lag apply?",
+   "options": [
+    "29 Aug 2024",
+    "29 Jan 2025",
+    "1 Jul 2026",
+    "7 Apr 2027"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "Effective date of the 30-day lag"
+  },
+  {
+   "id": "A3",
+   "prompt": "Which of these is NOT one of the two \"prohibited activities\" under the association rules (Intermediaries Reg 16A)?",
+   "options": [
+    "Giving advice or a recommendation on a security, directly or indirectly",
+    "Claiming returns or performance on a security, expressly or impliedly",
+    "Investor education that does neither of the above",
+    "Indirectly recommending a security through a \"code name\""
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "Pure investor education is the carve-out, not a prohibited activity"
+  },
+  {
+   "id": "A4",
+   "prompt": "The association rules directly bind:",
+   "options": [
+    "SEBI-regulated entities, market infrastructure institutions and their agents",
+    "Every YouTuber who discusses markets",
+    "Only stock exchanges",
+    "Only unregistered persons"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 0,
+   "why": "Reg 16A binds regulated entities, MIIs and their agents; it reaches creators indirectly"
+  },
+  {
+   "id": "A5",
+   "prompt": "An unregistered creator says in a video: \"Fund A cut its bank weight from 22% to 15% in October, per the AMC's monthly disclosure.\" This statement is best described as:",
+   "options": [
+    "A recommendation to sell Fund A",
+    "A performance claim",
+    "Factual information from a public disclosure",
+    "A trading call"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "Restating a public disclosure with its source is factual information"
+  },
+  {
+   "id": "A6",
+   "prompt": "Which phrase most clearly crosses into advice?",
+   "options": [
+    "\"Here is what the fund disclosed.\"",
+    "\"Over five years the fund returned 14% against a benchmark of 13% (AMFI data).\"",
+    "\"What questions might an investor ask about this change?\"",
+    "\"If you hold this fund, switch to Fund B now.\""
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 3,
+   "why": "A direct instruction to switch is advice; the others describe or ask"
+  },
+  {
+   "id": "A7",
+   "prompt": "A creator adds \"Not investment advice\" at the start of a video that says \"exit this fund before results\". The disclaimer:",
+   "options": [
+    "Converts the remark into education",
+    "Makes the video safe if prices shown are older than 30 days",
+    "Does not change the nature of the remark",
+    "Is required only for RAs"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "Substance beats labels; a disclaimer does not change a recommendation"
+  },
+  {
+   "id": "A8",
+   "prompt": "Under IA Reg 2(1)(m), \"consideration\" means:",
+   "options": [
+    "Cash fees only",
+    "Fees above ₹1 lakh a year",
+    "Only fees paid by AMCs",
+    "Any form of economic benefit, including non-cash benefit"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 3,
+   "why": "\"Consideration\" includes any economic benefit, cash or non-cash"
+  },
+  {
+   "id": "A9",
+   "prompt": "IA Reg 2(1)(l) excludes from \"investment advice\" advice given through:",
+   "options": [
+    "Newspapers, magazines or electronic/broadcast media widely available to the public",
+    "Paid one-to-one calls",
+    "Private WhatsApp groups",
+    "Email newsletters to paying subscribers"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 0,
+   "why": "Media proviso to IA Reg 2(1)(l); RA Regulations have no equivalent"
+  },
+  {
+   "id": "A10",
+   "prompt": "After the 25 Nov 2025 amendment, the minimum education for an individual IA is:",
+   "options": [
+    "Postgraduate in finance with 5 years' experience",
+    "A graduate degree in any discipline, or a CFA charter, plus NISM certification",
+    "Class XII plus NISM certification",
+    "A CA or CS qualification only"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 1,
+   "why": "Graduate in any discipline or CFA charter, plus NISM certification"
+  },
+  {
+   "id": "A11",
+   "prompt": "Which NISM certifications does an individual IA need?",
+   "options": [
+    "V-A only",
+    "XV only",
+    "X-A and X-B",
+    "X-C only"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "Both levels are required"
+  },
+  {
+   "id": "A12",
+   "prompt": "NISM X-B has which structure?",
+   "options": [
+    "90 MCQs + 6 caselets of 5 sub-questions, 150 marks, 3 hours",
+    "50 questions, 1 hour, no negative marking",
+    "100 questions, 2 hours, no negative marking",
+    "60 questions, 90 minutes"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 0,
+   "why": "90 × 1 + 6 × 5 × 2 = 150 marks, 120 questions, 3 hours"
+  },
+  {
+   "id": "A13",
+   "prompt": "An individual IA had a maximum of 220 clients on any day last financial year. Required deposit:",
+   "options": [
+    "₹50 lakh net worth",
+    "₹1 lakh",
+    "₹2 lakh",
+    "₹5 lakh"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "151–300 clients slab"
+  },
+  {
+   "id": "A14",
+   "prompt": "An individual IA must start converting to a non-individual IA when:",
+   "options": [
+    "Clients exceed 150",
+    "Clients exceed 1,000",
+    "The IA turns 60",
+    "Clients exceed 300 at any point, or fees in a financial year exceed ₹3 crore, whichever is earlier"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 3,
+   "why": "300 clients or ₹3 crore fees, whichever is earlier; apply within 3 months"
+  },
+  {
+   "id": "A15",
+   "prompt": "SEBI fees for an individual IA at application and on grant are:",
+   "options": [
+    "₹10,000 + ₹15,000",
+    "₹2,000 + ₹3,000",
+    "₹5,000 + ₹50,000",
+    "Nil"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 1,
+   "why": "₹2,000 + ₹3,000 for individuals and firms"
+  },
+  {
+   "id": "A16",
+   "prompt": "In fixed-fee mode, the maximum an IA may charge an individual or HUF client per family per year is:",
+   "options": [
+    "₹75,000",
+    "₹1,25,000",
+    "₹1,51,000",
+    "No limit"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "Fixed-fee cap per family per year"
+  },
+  {
+   "id": "A17",
+   "prompt": "In assets-under-advice (AUA) mode, the cap is:",
+   "options": [
+    "1% of AUA",
+    "5% of AUA",
+    "No cap",
+    "2.5% of AUA"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 3,
+   "why": "AUA-mode cap per family per year"
+  },
+  {
+   "id": "A18",
+   "prompt": "Since the 2 Apr 2025 circular, the maximum advance fee an IA may collect, if the client agrees, covers:",
+   "options": [
+    "One quarter",
+    "Two quarters",
+    "One year",
+    "Three years"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "Raised from two quarters (IA) and one quarter (RA)"
+  },
+  {
+   "id": "A19",
+   "prompt": "A part-time IA may have at most ___ clients at any time.",
+   "options": [
+    "50",
+    "75",
+    "150",
+    "300"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 1,
+   "why": "Part-time IA and part-time RA cap"
+  },
+  {
+   "id": "A20",
+   "prompt": "Under IA Reg 22(1), an individual IA:",
+   "options": [
+    "Shall not provide distribution services",
+    "May distribute mutual funds to non-advisory clients",
+    "May distribute if the commission is disclosed",
+    "May distribute through a family member to the same clients"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 0,
+   "why": "Verbatim rule"
+  },
+  {
+   "id": "A21",
+   "prompt": "A non-individual IA whose group also has a distribution company must ensure:",
+   "options": [
+    "Separate websites only",
+    "The IA earns no more than 50% of group revenue",
+    "Nothing; group companies are unrestricted",
+    "Client-level segregation at group level"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 3,
+   "why": "A client receives advice or distribution within the group, not both"
+  },
+  {
+   "id": "A22",
+   "prompt": "The RA Regulations' \"research services\" cover:",
+   "options": [
+    "Securities listed or proposed to be listed on a stock exchange",
+    "Any security, listed or not",
+    "Mutual fund units only",
+    "Unlisted companies only"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 0,
+   "why": "This is why an RA licence does not clearly cover open-ended MF calls"
+  },
+  {
+   "id": "A23",
+   "prompt": "An IA wants to publish research reports on listed stocks. Under RA Reg 3(1) proviso, the IA:",
+   "options": [
+    "Must always register separately as an RA",
+    "Need not register as an RA, subject to complying with RA Chapter III",
+    "Is barred from publishing research",
+    "Needs AMFI approval"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 1,
+   "why": "IAs issuing research reports are exempt from RA registration, subject to Chapter III"
+  },
+  {
+   "id": "A24",
+   "prompt": "Since 1 May 2026, a SEBI-registered IA posting market content on YouTube must show its registered name and registration number:",
+   "options": [
+    "Only in the video description",
+    "Only on its website",
+    "Nowhere; disclosure is optional",
+    "On the handle's home page near the handle name, and at the beginning of each piece of content"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 3,
+   "why": "Home page near the handle name, plus the start of every market-related post"
+  },
+  {
+   "id": "A25",
+   "prompt": "The Common Advertisement Code for regulated entities takes effect on:",
+   "options": [
+    "1 May 2026",
+    "8 Oct 2026",
+    "9 Nov 2026",
+    "7 Apr 2027"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 3,
+   "why": "180th day after gazette publication on 9 Oct 2026"
+  },
+  {
+   "id": "A26",
+   "prompt": "Which is prohibited in advertisements under the Common Advertisement Code?",
+   "options": [
+    "The entity's SEBI registration number",
+    "SEBI-specified disclaimers",
+    "Client testimonials",
+    "The entity's logo"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 2,
+   "why": "Testimonials are banned; the other three are mandatory"
+  },
+  {
+   "id": "A27",
+   "prompt": "An IA wants to show past performance to prospective clients. It must:",
+   "options": [
+    "Use any return it calculates itself",
+    "Use certified data through PaRRVA (Past Risk and Return Verification Agency)",
+    "Get AMFI's approval",
+    "Show only returns above the benchmark"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 1,
+   "why": "Past performance needs PaRRVA certification; enrolment deadline was 3 Aug 2026"
+  },
+  {
+   "id": "A28",
+   "prompt": "A person distributing mutual funds who is not a registered IA may NOT call themselves:",
+   "options": [
+    "\"Independent Financial Adviser\" or \"Wealth Adviser\"",
+    "AMFI-registered MFD",
+    "Mutual Fund Distributor",
+    "ARN holder"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 0,
+   "why": "Nomenclature reserved for registered IAs"
+  },
+  {
+   "id": "A29",
+   "prompt": "An AMC wants to pay an unregistered creator whose videos rank funds as \"top 5 to buy now\". Under the association rules, the AMC:",
+   "options": [
+    "May pay if the creator adds a disclaimer",
+    "May not associate with the creator, directly or indirectly",
+    "May pay only through an agency",
+    "May pay only for videos older than 30 days"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 1,
+   "why": "\"Top 5 to buy now\" is a recommendation, so the creator is engaged in a prohibited activity"
+  },
+  {
+   "id": "A30",
+   "prompt": "Which framework replaced the SEBI (Mutual Funds) Regulations, 1996, from 1 Apr 2026?",
+   "options": [
+    "SEBI (Mutual Funds) Regulations, 2026",
+    "SEBI (Collective Investment Schemes) Regulations",
+    "AMFI Code of Conduct 2026",
+    "SEBI (Intermediaries) Regulations, 2008"
+   ],
+   "section": "A",
+   "case": null,
+   "answer": 0,
+   "why": "Notified Jan 2026, in force 1 Apr 2026"
+  },
+  {
+   "id": "B1.1",
+   "prompt": "Does the Infosys price chart fall inside the 30-day window under the amended FAQ Q8?",
+   "options": [
+    "No; only intraday data counts",
+    "Yes; it uses market price data from the preceding 30 days",
+    "No; the 3-month rule still applies, so only data before mid-August counts",
+    "Price data rules apply only to RAs"
+   ],
+   "section": "B",
+   "case": "Case 1: The October review",
+   "answer": 1,
+   "why": "18 Nov publication with prices to 15 Nov sits well inside 30 days. Pairing the chart with a verdict on the stock is what the rule targets."
+  },
+  {
+   "id": "B1.2",
+   "prompt": "Which element is most clearly a recommendation?",
+   "options": [
+    "The list of October buys and sells",
+    "The disclosure source",
+    "\"I'd trim my Fund X holding and move to Fund Y\"",
+    "The channel's subscriber count"
+   ],
+   "section": "B",
+   "case": "Case 1: The October review",
+   "answer": 2,
+   "why": "A forward-looking instruction to sell one fund and buy another. \"Bought too late\" is grey; this line is not."
+  },
+  {
+   "id": "B1.3",
+   "prompt": "Can the AMC lawfully continue the sponsorship?",
+   "options": [
+    "Yes, because Ravi adds a disclaimer",
+    "Yes, because the video is on public media",
+    "No; the AMC must not associate with a person engaged in a prohibited activity",
+    "Yes, if the sponsorship is below ₹1 lakh"
+   ],
+   "section": "B",
+   "case": "Case 1: The October review",
+   "answer": 2,
+   "why": "Ravi is engaged in a prohibited activity (advice), so the AMC must not associate with him. The disclaimer and the public-media point don't help the AMC."
+  },
+  {
+   "id": "B1.4",
+   "prompt": "Ravi argues the \"for education only\" slide protects him. The best response is:",
+   "options": [
+    "It does; SEBI follows labels",
+    "SEBI looks at substance; the slide does not change a recommendation into education",
+    "It protects him only on Instagram",
+    "It protects him if he is a graduate"
+   ],
+   "section": "B",
+   "case": "Case 1: The October review",
+   "answer": 1,
+   "why": "SEBI treated \"education\" labels as irrelevant in the Avadhut Sathe order (23 Oct 2026)."
+  },
+  {
+   "id": "B1.5",
+   "prompt": "Which edit makes the video most defensible while keeping it useful?",
+   "options": [
+    "Keep everything and add a longer disclaimer",
+    "Move the recommendation to the pinned comment",
+    "Blur the stock names but keep the recommendation",
+    "Remove the \"trim and move\" line and the recent price chart; keep the disclosed portfolio changes with sources"
+   ],
+   "section": "B",
+   "case": "Case 1: The October review",
+   "answer": 3,
+   "why": "Removing the recommendation and the recent price chart leaves defensible factual content. A pinned comment or blurred names still carry the recommendation."
+  },
+  {
+   "id": "B2.1",
+   "prompt": "What deposit must she maintain in year one?",
+   "options": [
+    "₹50 lakh net worth",
+    "₹5 lakh",
+    "₹1 lakh",
+    "Nil"
+   ],
+   "section": "B",
+   "case": "Case 2: Priya sets up as an IA",
+   "answer": 2,
+   "why": "Up to 150 clients. Net worth was replaced by the deposit in Dec 2024."
+  },
+  {
+   "id": "B2.2",
+   "prompt": "What does she pay SEBI at application and on grant of registration?",
+   "options": [
+    "₹2,000 and ₹3,000",
+    "₹10,000 and ₹15,000",
+    "₹2,000 and ₹30,000",
+    "₹1,000 only"
+   ],
+   "section": "B",
+   "case": "Case 2: Priya sets up as an IA",
+   "answer": 0,
+   "why": "₹2,000 application + ₹3,000 registration (covers five years). IAASB fees are extra."
+  },
+  {
+   "id": "B2.3",
+   "prompt": "Can her husband sell regular-plan mutual funds to her advisory clients?",
+   "options": [
+    "Yes, with written consent",
+    "Yes, if he discloses the commission",
+    "No; Reg 22(2) bars the family of an individual IA from distributing to the IA's clients",
+    "Yes, after one year"
+   ],
+   "section": "B",
+   "case": "Case 2: Priya sets up as an IA",
+   "answer": 2,
+   "why": "Family (spouse, children, parents) of an individual IA may not distribute to the IA's clients."
+  },
+  {
+   "id": "B2.4",
+   "prompt": "In year three she has 320 clients. What must she do?",
+   "options": [
+    "Notify the supervisory body, start the transition and apply for non-individual registration within three months",
+    "Nothing until she reaches 1,000",
+    "Stop taking clients permanently",
+    "Become a part-time IA"
+   ],
+   "section": "B",
+   "case": "Case 2: Priya sets up as an IA",
+   "answer": 0,
+   "why": "Over 300 clients triggers notification, transition and an in-principle application within three months. During the transition she may keep onboarding."
+  },
+  {
+   "id": "B2.5",
+   "prompt": "A family client asks to prepay three years of fees in fixed-fee mode. What is the most she may collect upfront?",
+   "options": [
+    "Three years' fees, up to ₹4,53,000",
+    "One year's fees, within ₹1,51,000 for that family",
+    "Two quarters' fees",
+    "Any amount the client agrees to"
+   ],
+   "section": "B",
+   "case": "Case 2: Priya sets up as an IA",
+   "answer": 1,
+   "why": "Advance fees are capped at one year, if the client agrees, and the per-family cap still applies."
+  }
+ ],
+ "cases": {
+  "Case 1: The October review": "Ravi runs an unregistered YouTube channel with 400,000 subscribers. He earns from YouTube ads and an AMC sponsorship. On 18 Nov 2026 he publishes \"October portfolio review: Fund X\". The video shows:\n- Fund X's October buys and sells, taken from the AMC's monthly portfolio disclosure\n- A price chart of Infosys running up to 15 Nov 2026, next to his remark \"they bought Infosys too late\"\n- His closing line: \"Honestly, I'd trim my Fund X holding and move to Fund Y.\"\n- A slide reading \"Not investment advice. For education only.\"",
+  "Case 2: Priya sets up as an IA": "Priya has a B.Com degree and has passed NISM X-A and X-B. She plans to register as an individual IA and expects about 120 clients in year one. Her husband is an AMFI-registered mutual fund distributor."
+ }
+}
